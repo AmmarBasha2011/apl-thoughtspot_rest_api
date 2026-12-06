@@ -1,0 +1,20 @@
+{
+  "name": "thoughtspot_rest_api",
+  "package": "thoughtspot_rest_api",
+  "version": "1.0.0",
+  "title": "مكتبة thoughtspot_rest_api — مكتبة thoughtspot_rest_api للغة APL للغة APL",
+  "description": "مكتبة thoughtspot_rest_api للغة APL. كلمات عربية للغة APL تلف حزمة thoughtspot_rest_api.",
+  "entry": "thoughtspot_rest_api_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "thoughtspot_rest_api"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "thoughtspot_rest_api"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-thoughtspot_rest_api"
+}
