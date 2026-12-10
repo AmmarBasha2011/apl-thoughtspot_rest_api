@@ -3,7 +3,7 @@
  "package": "thoughtspot_rest_api",
  "version": "1.0.0",
  "title": "مكتبة thoughtspot_rest_api للغة APL",
- "description": "مكتبة thoughtspot_rest_api للغة APL. كلمات عربية للغة APL تلف حزمة thoughtspot_rest_api.",
+ "description": "التحكّم بمنصّة ThoughtSpot عبر واجهتها بأسماء عربية: التقارير والمجموعات.",
  "entry": "thoughtspot_rest_api_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
